@@ -1,32 +1,79 @@
-# Pauline Kurdt
-### Technical Writer | Technical Documentation | IT & Engineering
+# Heraldic Checky Quilt Block Pattern — Release Notes v2.0
 
-**Kustom Technical Communications**  
-*Aligning Technical Knowledge with Clear Communication.*
+## Project Overview
 
-## About Me
+This project demonstrates the development of formal release documentation for the Heraldic Checky Quilt Block Pattern, published by Kat's Kustom Krafts, L.L.C.
 
-I am a technical professional transitioning from Test Engineering and IT Operations into Technical Writing. My experience includes technical troubleshooting, process documentation, test execution, quality assurance, and cross-functional collaboration.
+The release notes communicate dimensional corrections, revised cutting instructions, and updated pattern specifications introduced in Version 2.0. They provide existing customers with information about what changed, how the changes may affect their projects, and recommended actions when transitioning from the previous version.
 
-I specialize in transforming complex technical processes into clear, accurate, and accessible documentation.
+## Document Classification
 
-## Technical Writing Skills
+| Attribute | Description |
+|---|---|
+| Document Type | Release Notes |
+| Primary Category | Release Documentation |
+| Secondary Category | Documentation Management and Change Control |
+| Industry | Arts & Crafts |
+| Product | Heraldic Checky Quilt Block Pattern |
+| Version | 2.0 |
+| Revision Date | November 6, 2026 |
+| Publisher | Kat's Kustom Krafts, L.L.C. |
+| Intended Audience | Quilters and existing pattern customers |
+| Technical Writer | Pauline Kurdt |
 
-- Technical documentation and procedural writing
-- Standard operating procedures (SOPs)
-- Troubleshooting guides and knowledge-base documentation
-- Instructional writing and visual documentation
-- Documentation quality and consistency
-- Git and GitHub for documentation version control
+## Project Objectives
 
-## Portfolio Projects
+- Communicate product revisions clearly and accurately.
+- Document changes between pattern versions.
+- Explain the impact of dimensional corrections on existing customers.
+- Provide actionable guidance for transitioning to the updated version.
+- Support documentation traceability and version control.
+- Maintain consistency between product specifications and instructional materials.
 
-My portfolio includes instructional quilt block patterns developed using structured procedures, diagrams, and version-controlled documentation.
+## Key Changes in Version 2.0
 
-These projects demonstrate my ability to communicate detailed technical processes to readers with varying levels of experience.
+- Revised the finished quilt block dimension from 8 inches to 9 inches.
+- Updated fabric cutting instructions to use 1⅝-inch strips.
+- Confirmed the 8 × 8 checkerboard configuration containing 64 squares.
+- Revised associated cutting charts and dimensional references.
+- Updated pattern version identification.
 
-## Kustom Technical Communications
+## Technical Writing Competencies Demonstrated
 
-Kustom Technical Communications is my developing professional brand for technical writing, documentation development, and instructional materials.
+- Release documentation
+- Change management
+- Version control
+- Technical specifications
+- Technical accuracy
+- Audience-focused communication
+- Customer impact analysis
+- Procedural communication
+- Document formatting and design
+- Information organization
+- Documentation quality assurance
 
-**Tagline:** *Aligning Technical Knowledge with Clear Communication.*
+## Project Deliverable
+
+**Heraldic Checky Quilt Block Pattern — Release Notes v2.0**
+
+The release notes provide a concise, structured reference containing a release overview, summary of changes, customer impact assessment, and recommended actions.
+
+## Business Application
+
+Although release notes are commonly associated with software development, the same documentation principles apply to manufactured products, digital publications, instructional materials, and consumer products.
+
+This project demonstrates the ability to apply established technical documentation practices across industries and product types.
+
+## About the Technical Writer
+
+This document was developed as part of the Kustom Technical Communications professional technical writing portfolio, demonstrating the application of technical writing methodologies to a real-world product developed by Kat's Kustom Krafts, L.L.C.
+
+---
+
+**Kustom Technical Communications**
+
+*Aligning Technical Knowledge with Clear Communication*
+
+A trade name of Kat's Kustom Krafts, L.L.C.
+
+© 2026 Kat's Kustom Krafts, L.L.C. All rights reserved.
